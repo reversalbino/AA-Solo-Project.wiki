@@ -1,0 +1,1 @@
+![DB Schema](/Users/Kevin/Downloads/Solo-Project-DB-Schema.png)
