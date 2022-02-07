@@ -1,1 +1,1 @@
-![DB Schema](/Users/Kevin/Downloads/Solo-Project-DB-Schema.png)
+https://dbdiagram.io/d/6200a55385022f4ee54a5f26
